@@ -1,0 +1,5 @@
+Model,Best_Params,Test_R2,Test_RMSE,Test_MAE,CV_R2,Optimization_Time
+Random_Forest,"{'n_estimators': 200, 'min_samples_split': 5, 'min_samples_leaf': 1, 'max_features': 'log2', 'max_depth': None}",0.978000100128458,10396.03947265719,5972.601819502732,0.973156912627724,119.31058931350708
+XGBoost,"{'subsample': 0.8, 'n_estimators': 100, 'min_child_weight': 3, 'max_depth': 9, 'learning_rate': 0.05, 'colsample_bytree': 0.8}",0.9755934416406612,10949.917295962248,6886.5403987690715,0.9723911537535207,15.205761671066284
+Linear_Regression,N/A,0.08337795591462582,67104.66559093303,55307.907063703235,,
+Ridge_Regression,"{'solver': 'svd', 'alpha': 100}",0.08335969646326036,67105.3339625283,55310.5982419762,0.08224532225265728,6.9862260818481445
